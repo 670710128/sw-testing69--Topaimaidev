@@ -39,3 +39,14 @@
 ## 5 การทดสอบระดับใดควรจับได้
 
 รอเขียน
+
+## แหล่งอ้างอิง
+
+- OpenAI. (2026). OpenAI – Hugging Face Incident Technical Report. เผยแพร่วันที่ 27 สิงหาคม 2026  
+https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf  
+- OpenAI. (2026). OpenAI and Hugging Face partner to address security incident during model evaluation. เผยแพร่วันที่ 21 สิงหาคม 2026  
+https://openai.com/th-TH/index/hugging-face-model-evaluation-security-incident/
+
+## การใช้ AI
+
+ใช้ cludeAI ช่วย ค้นหาบทความและรายงานจาก OpenAI โดยที่อ่านด้วยตนเองก่อนแล้วให้ AI แปลเป็นภาษาไทย รวมทั้งให้ช่วยอธิบาย CaaS, SSRF, และ RubyGems สุดท้ายให้ AI ลองสรุปจากที่อ่านมา ทุกบรรทัดในหัวข้อที่ 3 ตรวจสอบโดยการเทียบกับรายงานฉบับจริงแล้ว
