@@ -26,10 +26,6 @@
 
 
 
-**แหล่งอ้างอิง:** OpenAI (2026)
-
-
-
 ## 3 Error, Defect และ Failure
 
 **Error**  
