@@ -1,7 +1,7 @@
 # นักสืบ Software Failure
 
-**OpenAI – Hugging Face Incident**  
-July 2026
+### **OpenAI – Hugging Face Incident**  
+##### July 2026
 
 ## 1 เกิดอะไรขึ้น
 
